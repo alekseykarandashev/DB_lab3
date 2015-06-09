@@ -2,7 +2,7 @@
 
 Данный репозиторий предназначен для выполнения и сдачи лабораторной работы №3.
 
-Методические указания доступны [здесь](https://github.com/db2015ss/syllabus/blob/master/labwork3.md).
+Методические указания доступны [здесь](https://github.com/db2015ss/syllabus/blob/master/labworks/labwork3.md).
 
 Инструкции по порядку сдачи можно почитать [здесь](https://github.com/db2015ss/syllabus/blob/master/git.md).
 
