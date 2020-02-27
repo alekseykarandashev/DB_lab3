@@ -1,3 +1,5 @@
+[![Build Status](https://travis-ci.com/db-course/labwork3.svg?token=MsuP4kMYBHbw1EnnXrZq&branch=master)](https://travis-ci.com/db-course/labwork3)
+
 # Репозиторий лабораторной работы №3 (Создание базы данных в СУБД SQLite)
 
 Данный репозиторий предназначен для выполнения и сдачи лабораторной работы №3.
