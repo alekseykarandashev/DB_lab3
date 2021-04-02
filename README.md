@@ -1,5 +1,4 @@
 [![Build Status](https://travis-ci.com/db-course/labwork3.svg?token=MsuP4kMYBHbw1EnnXrZq&branch=master)](https://travis-ci.com/db-course/labwork3)
-[![Labwork 3 check](https://github.com/db-course/labwork3/workflows/Labwork%203%20check/badge.svg?branch=master)](https://github.com/db-course/labwork3/actions?query=workflow%3A%22Labwork+3+check%22)
 
 # Репозиторий лабораторной работы №3 (Создание базы данных в СУБД SQLite)
 
