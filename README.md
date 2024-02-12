@@ -1,25 +1,24 @@
-[![Build Status](https://travis-ci.com/db-course/labwork3.svg?token=MsuP4kMYBHbw1EnnXrZq&branch=master)](https://travis-ci.com/db-course/labwork3)
-[![Labwork 3 check](https://github.com/db-course/labwork3/workflows/Labwork%203%20check/badge.svg?branch=master)](https://github.com/db-course/labwork3/actions?query=workflow%3A%22Labwork+3+check%22)
+[![Lab 3 check](https://github.com/db-course/lab3/workflows/Lab%203%20check/badge.svg?branch=master)](https://github.com/db-course/lab3/actions?query=workflow%3A%22Lab+3+check%22)
 
 # Репозиторий лабораторной работы №3 (Создание базы данных в СУБД SQLite)
 
 Данный репозиторий предназначен для выполнения и сдачи лабораторной работы №3.
 
-Методические указания доступны [здесь](https://github.com/db-course/syllabus/blob/master/labworks/labwork3.md).
+[Методические указания по выполнению лабораторной работы](https://github.com/db-course/syllabus/blob/master/labs/lab3.md).
 
-Инструкции по порядку сдачи можно почитать [здесь](https://github.com/db-course/syllabus/blob/master/git.md).
+[Инструкции по использованию git для сдачи](https://github.com/db-course/syllabus/blob/master/git.md).
 
 1. Форкните данный репозиторий.
 2. Клонируйте его на свой компьютер.
 3. Скопируйте в локальный репозиторий файл снимка экрана схемы данных из Microsoft Access.
-4. Редактируйте файл скрипта `labwork3.sql`, сохраняя промежуточные результаты в виде коммитов в локальный репозиторий.
+4. Редактируйте файл скрипта `lab3.sql`, сохраняя промежуточные результаты в виде коммитов в локальный репозиторий.
 5. Когда скрипт будет готов, опубликуйте содержимое локального репозитория на GitHub.
 6. Создайте пулл-реквест в данный репозиторий для сдачи лабораторной работы.
 
 В пулл-реквесте должны быть представлены:
-* Файл скрипта `labwork3.sql`
+* Файл скрипта `lab3.sql`
 * Файл снимка экрана схемы данных из Microsoft Access
 
 Не нужно включать в пулл-реквест посторонние файлы. Также не следует редактировать файл `README.md` (это инструкция, которую вы читаете).
 
-Открытый пулл-реквест закрывать нельзя. Если обнаружилась ошибка, исправьте ее и сохраните исправления в виде нового коммита. Он появится в пулл-реквесте автоматически.
+Удалять репозиторий-форк и закрывать открытый пулл-реквест нельзя. Если обнаружилась ошибка, исправьте ее и сохраните исправления в виде нового коммита. Он появится в пулл-реквесте автоматически.

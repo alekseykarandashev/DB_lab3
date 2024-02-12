@@ -1,17 +1,17 @@
-name: Labwork 3 check
+name: Lab 3 check
 on: 
   push:
     paths:
-      - 'labwork3.sql'
+      - 'lab3.sql'
   pull_request:
     paths:
-      - 'labwork3.sql'
+      - 'lab3.sql'
   workflow_dispatch:
 jobs:
   build:
     name: SQLite verification
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
       - name: Database consistency check
-        run: sqlite3 test.db < labwork3.sql && sqlite3 test.db < labwork3.sql
+        run: sqlite3 test.db < lab3.sql && sqlite3 test.db < lab3.sql
