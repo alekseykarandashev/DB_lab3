@@ -1,5 +1,3 @@
-[![Lab 3 check](https://github.com/db-course/lab3/workflows/Lab%203%20check/badge.svg?branch=master)](https://github.com/db-course/lab3/actions?query=workflow%3A%22Lab+3+check%22)
-
 # Репозиторий лабораторной работы №3 (Создание базы данных в СУБД SQLite)
 
 Данный репозиторий предназначен для выполнения и сдачи лабораторной работы №3.
