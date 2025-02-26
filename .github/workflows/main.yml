@@ -1,11 +1,17 @@
 name: Lab 3 check
 on: 
   push:
+    branches: [ "master" ]
     paths:
       - 'lab3.sql'
+      - 'access.png'
+      - 'access.jpg'
   pull_request:
+    branches: [ "master" ]
     paths:
       - 'lab3.sql'
+      - 'access.png'
+      - 'access.jpg'
   workflow_dispatch:
 jobs:
   build:
@@ -13,5 +19,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Database consistency check
-        run: sqlite3 test.db < lab3.sql && sqlite3 test.db < lab3.sql
+      - name: database consistency check
+        run: |
+          if sqlite3 test.db < lab3.sql && sqlite3 test.db < lab3.sql; then
+            echo "✅ SQLite database consistency check succeeded."
+          else
+            echo "❌ SQLite database consistency check verified!"
+            exit 1
+          fi
+      - name: screenshot existence
+        run: |
+          if test -f access.png || test -f access.jpg; then
+            echo "✅ Access screenshot found."
+          else
+            echo "❌ Access screenshot not found!"
+            exit 1
+          fi
